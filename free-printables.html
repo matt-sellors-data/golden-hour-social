@@ -41,6 +41,9 @@ padding:12px 22px;border-radius:999px;margin:6px 8px 6px 0;box-shadow:0 3px 0 va
 section{padding:64px 0}
 section.alt{background:var(--paper)}
 .intro{max-width:44em;margin-bottom:28px}
+.about{display:flex;gap:36px;align-items:flex-start}
+.about img.author{width:220px;height:220px;border-radius:50%;object-fit:cover;flex-shrink:0;
+border:6px solid var(--paper);box-shadow:var(--shadow)}
 .feature{display:grid;grid-template-columns:320px 1fr;gap:36px;align-items:start;background:var(--paper);
 border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
 .feature img{width:100%;border-radius:6px;box-shadow:0 6px 18px rgba(58,36,22,.2)}
@@ -72,7 +75,8 @@ footer{background:var(--brown);color:#f3e3c3;padding:28px 0;font-size:.88rem}
 footer a{color:#fff}
 @media (max-width:760px){
 .hero{padding:36px 0 44px}.hero .wrap,.feature,.two{grid-template-columns:1fr}
-.hero img{max-width:300px;transform:none}.feature{padding:20px}.feature img{max-width:280px;justify-self:center}
+.hero img{max-width:300px;transform:none}.about{flex-direction:column;align-items:center}
+.about img.author{width:180px;height:180px}.feature{padding:20px}.feature img{max-width:280px;justify-self:center}
 section{padding:44px 0}header .wrap{padding-top:8px;padding-bottom:8px}nav{gap:2px 14px}
 .wrap{padding:0 16px}}
 </style></head><body>

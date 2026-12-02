@@ -66,6 +66,11 @@ border:1px solid var(--sand);transition:transform .15s}
 .printable img{width:100%;aspect-ratio:1/1.41;object-fit:cover;border-radius:4px;border:1px solid var(--sand);background:#fff}
 .printable span{display:block;font-weight:bold;font-size:.92rem;margin-top:8px;line-height:1.3}
 .printable small{color:var(--grey);font-size:.78rem}
+.inside{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:24px}
+.inside figure{margin:0;background:var(--paper);border-radius:var(--radius);padding:12px;border:1px solid var(--sand)}
+.inside img{width:100%;border-radius:6px;display:block}
+.inside figcaption{font-style:italic;color:var(--grey);font-size:.95rem;padding:10px 4px 2px}
+.feature h3 a{color:inherit;text-decoration:none}.feature h3 a:hover{color:var(--red)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 .panel{background:var(--paper);border-radius:var(--radius);padding:26px;border:1px solid var(--sand)}
 .panel ul{padding-left:1.2em;margin:.4em 0 1em}
@@ -96,10 +101,10 @@ by Matt Sellors.</p>
 <section id="picture-books"><div class="wrap"><h2>Picture books</h2>
 <p class="intro">Funny, heartfelt rhyming stories made to be read aloud, with a chant to join in with and a
 little creature hiding on every page.</p><div class="feature"><img src="assets/covers/leaf-at-the-top.jpg" alt="Front cover of The Leaf at the Top of the Tree" loading="lazy">
-<div><p class="tagline">A picture book about luck, change and hope</p><h3>The Leaf at the Top of the Tree</h3><p>He was the proudest leaf on the tallest tree on the hill, until the wind had other ideas. Blown down, picked up, painted, buried and found again, the leaf&#x27;s life takes one surprising turn after another. Lucky? Unlucky? Who knows? Can you spot the pigeon hiding on every page?</p>
-<a class="button light" href="https://www.amazon.co.uk/dp/B0HT92W6VR" rel="noopener">Paperback Amazon UK</a><a class="button light" href="https://www.amazon.com/dp/B0HT92W6VR" rel="noopener">Paperback Amazon US</a><a class="button light" href="https://www.amazon.co.uk/dp/B0HSSFSLQ1" rel="noopener">Kindle Amazon UK</a><a class="button light" href="https://www.amazon.com/dp/B0HSSFSLQ1" rel="noopener">Kindle Amazon US</a></div></div><div class="feature"><img src="assets/covers/sweeter-rita.jpg" alt="Front cover of Sweeter Rita, the Great Sweet Eater" loading="lazy">
-<div><p class="tagline">A picture book about sweets, sharing and saying &quot;that&#x27;s enough&quot;</p><h3>Sweeter Rita, the Great Sweet Eater</h3><p>Rita LOVES sweeties, and whenever she cries, Mum and Gran give her more. But one stamp too many, and the ground swallows her up! Deep underground, a magic chant makes the sweets pour down… and nobody knows how to make them stop. Can you spot the jelly bear hiding on every page?</p>
-<a class="button light" href="https://www.amazon.co.uk/dp/B0GXMH7TS5" rel="noopener">Kindle Amazon UK</a><a class="button light" href="https://www.amazon.com/dp/B0GXMH7TS5" rel="noopener">Kindle Amazon US</a></div></div></div></section>
+<div><p class="tagline">A picture book about luck, change and hope</p><h3><a href="the-leaf-at-the-top-of-the-tree.html">The Leaf at the Top of the Tree</a></h3><p>He was the proudest leaf on the tallest tree on the hill, until the wind had other ideas. Blown down, picked up, painted, buried and found again, the leaf&#x27;s life takes one surprising turn after another. Lucky? Unlucky? Who knows? Can you spot the pigeon hiding on every page?</p>
+<a class="button" href="the-leaf-at-the-top-of-the-tree.html">More about this book</a><a class="button light" href="https://www.amazon.co.uk/dp/B0HT92W6VR" rel="noopener">Paperback Amazon UK</a><a class="button light" href="https://www.amazon.com/dp/B0HT92W6VR" rel="noopener">Paperback Amazon US</a><a class="button light" href="https://www.amazon.co.uk/dp/B0HSSFSLQ1" rel="noopener">Kindle Amazon UK</a><a class="button light" href="https://www.amazon.com/dp/B0HSSFSLQ1" rel="noopener">Kindle Amazon US</a></div></div><div class="feature"><img src="assets/covers/sweeter-rita.jpg" alt="Front cover of Sweeter Rita, the Great Sweet Eater" loading="lazy">
+<div><p class="tagline">A picture book about sweets, sharing and saying &quot;that&#x27;s enough&quot;</p><h3><a href="sweeter-rita.html">Sweeter Rita, the Great Sweet Eater</a></h3><p>Rita LOVES sweeties, and whenever she cries, Mum and Gran give her more. But one stamp too many, and the ground swallows her up! Deep underground, a magic chant makes the sweets pour down… and nobody knows how to make them stop. Can you spot the jelly bear hiding on every page?</p>
+<a class="button" href="sweeter-rita.html">More about this book</a><a class="button light" href="https://www.amazon.co.uk/dp/B0GXMH7TS5" rel="noopener">Kindle Amazon UK</a><a class="button light" href="https://www.amazon.com/dp/B0GXMH7TS5" rel="noopener">Kindle Amazon US</a></div></div></div></section>
 
 <section id="puzzle-books" class="alt"><div class="wrap"><h2>Golden Hour Puzzles</h2>
 <p class="intro">Themed word search books for adults, with a short fact on every puzzle, clear print and full
@@ -128,7 +133,7 @@ or in the classroom.</p><div class="printables"><a class="printable" href="print
 children joining in the chant, hunting for the pigeon and acting out the story.</p>
 <ul><li>For EYFS and Key Stage 1</li><li>Half-day and full-day visits</li><li>Signed copies available</li></ul>
 <a class="button" href="mailto:schools@mattsellorsbooks.co.uk?subject=School%20visit%20or%20teachers%27%20pack">Email about a visit</a></div>
-<div class="panel"><h3>Teachers' packs</h3><p>Printable packs for <em>The Leaf at the Top of the Tree</em> and <em>Sweeter Rita, the Great Sweet Eater</em>, written with primary teachers in mind:</p><ul><li>Reading notes and discussion questions</li><li>Word wall and word cards</li>
+<div class="panel"><h3>Teachers' packs</h3><p>Printable packs for <em><a href="the-leaf-at-the-top-of-the-tree.html">The Leaf at the Top of the Tree</a></em> and <em><a href="sweeter-rita.html">Sweeter Rita, the Great Sweet Eater</a></em>, written with primary teachers in mind:</p><ul><li>Reading notes and discussion questions</li><li>Word wall and word cards</li>
 <li>Sorting, sequencing, rhyme and writing sheets</li><li>Colouring pages, a word search and a checklist</li>
 <li>A class play to perform, and a certificate</li></ul><p><a class="button" href="https://payhip.com/b/sRqJh" rel="noopener">Buy the Leaf pack, £2.99</a><a class="button" href="https://payhip.com/b/eDdA1" rel="noopener">Buy the Rita pack, £2.99</a></p></div></div></div></section>
 

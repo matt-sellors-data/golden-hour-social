@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /make/
+
+Sitemap: https://mattsellorsbooks.co.uk/sitemap.xml

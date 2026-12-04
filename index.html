@@ -48,6 +48,18 @@ border:6px solid var(--paper);box-shadow:var(--shadow)}
 .feature{display:grid;grid-template-columns:320px 1fr;gap:36px;align-items:start;background:var(--paper);
 border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
 .feature img{width:100%;border-radius:6px;box-shadow:0 6px 18px rgba(58,36,22,.2)}
+.cover{position:relative}
+.cover img{display:block}
+.hero .cover{width:100%;max-width:440px;justify-self:center;transform:rotate(2deg)}
+.hero .cover img{max-width:none;transform:none}
+.star{position:absolute;left:-26px;bottom:-22px;width:136px;height:136px;display:flex;align-items:center;
+justify-content:center;text-align:center;padding:22px;font-family:"Lilita One",Arial,sans-serif;font-size:1.02rem;
+line-height:1.1;color:#a92a1b;background:radial-gradient(circle at 40% 35%,#fff3b0,#f6c445 55%,#e3a21a);
+clip-path:polygon(50% 0%,61% 12%,77% 7%,79% 23%,95% 25%,89% 40%,100% 50%,89% 60%,95% 75%,79% 77%,77% 93%,
+61% 88%,50% 100%,39% 88%,23% 93%,21% 77%,5% 75%,11% 60%,0% 50%,11% 40%,5% 25%,21% 23%,23% 7%,39% 12%);
+filter:drop-shadow(0 4px 6px rgba(0,0,0,.35));transform:rotate(-12deg);animation:wobble 2.8s ease-in-out infinite}
+@keyframes wobble{0%,100%{transform:rotate(-12deg) scale(1)}50%{transform:rotate(-6deg) scale(1.07)}}
+@media (prefers-reduced-motion:reduce){.star{animation:none}}
 .tagline{color:var(--gold);font-weight:bold;letter-spacing:.04em;text-transform:uppercase;font-size:.85rem;margin:0 0 .3em}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
 .card{background:var(--cream);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;
@@ -88,6 +100,8 @@ footer a{color:#fff}
 .hero{padding:36px 0 44px}.hero .wrap,.feature,.two{grid-template-columns:1fr}
 .hero img{max-width:300px;transform:none}.about{flex-direction:column;align-items:center}
 .about img.author{width:180px;height:180px}.feature{padding:20px}.feature img{max-width:280px;justify-self:center}
+.feature .cover{max-width:280px;justify-self:center}.hero .cover{max-width:300px;transform:none}
+.star{width:112px;height:112px;font-size:.9rem;left:-14px;bottom:-16px;padding:18px}
 section{padding:44px 0}header .wrap{padding-top:8px;padding-bottom:8px}nav{gap:2px 14px}
 .wrap{padding:0 16px}}
 </style></head><body>
@@ -127,7 +141,7 @@ by Matt Sellors.</p>
 <p class="intro">Funny, heartfelt rhyming stories made to be read aloud, with a chant to join in with and a
 little creature hiding on every page.</p><div class="feature"><img src="assets/covers/leaf-at-the-top.jpg" alt="Front cover of The Leaf at the Top of the Tree" loading="lazy">
 <div><p class="tagline">A picture book about luck, change and hope</p><h3><a href="the-leaf-at-the-top-of-the-tree.html">The Leaf at the Top of the Tree</a></h3><p>He was the proudest leaf on the tallest tree on the hill, until the wind had other ideas. Blown down, picked up, painted, buried and found again, the leaf&#x27;s life takes one surprising turn after another. Lucky? Unlucky? Who knows? Can you spot the pigeon hiding on every page?</p>
-<a class="button" href="the-leaf-at-the-top-of-the-tree.html">More about this book</a><a class="button light" href="https://www.amazon.co.uk/dp/B0HT92W6VR" rel="noopener">Paperback Amazon UK</a><a class="button light" href="https://www.amazon.com/dp/B0HT92W6VR" rel="noopener">Paperback Amazon US</a><a class="button light" href="https://www.amazon.co.uk/dp/B0HSSFSLQ1" rel="noopener">Kindle Amazon UK</a><a class="button light" href="https://www.amazon.com/dp/B0HSSFSLQ1" rel="noopener">Kindle Amazon US</a></div></div><div class="feature"><img src="assets/covers/sweeter-rita.jpg" alt="Front cover of Sweeter Rita, the Great Sweet Eater" loading="lazy">
+<a class="button" href="the-leaf-at-the-top-of-the-tree.html">More about this book</a><a class="button light" href="https://www.amazon.co.uk/dp/B0HT92W6VR" rel="noopener">Paperback Amazon UK</a><a class="button light" href="https://www.amazon.com/dp/B0HT92W6VR" rel="noopener">Paperback Amazon US</a><a class="button light" href="https://www.amazon.co.uk/dp/B0HSSFSLQ1" rel="noopener">Kindle Amazon UK</a><a class="button light" href="https://www.amazon.com/dp/B0HSSFSLQ1" rel="noopener">Kindle Amazon US</a></div></div><div class="feature"><div class="cover"><img src="assets/covers/sweeter-rita.jpg" alt="Front cover of Sweeter Rita, the Great Sweet Eater" loading="lazy"><span class="star">Paperback next week!</span></div>
 <div><p class="tagline">A picture book about sweets, sharing and saying &quot;that&#x27;s enough&quot;</p><h3><a href="sweeter-rita.html">Sweeter Rita, the Great Sweet Eater</a></h3><p>Rita LOVES sweeties, and whenever she cries, Mum and Gran give her more. But one stamp too many, and the ground swallows her up! Deep underground, a magic chant makes the sweets pour down… and nobody knows how to make them stop. Can you spot the jelly bear hiding on every page?</p>
 <a class="button" href="sweeter-rita.html">More about this book</a><a class="button light" href="https://www.amazon.co.uk/dp/B0GXMH7TS5" rel="noopener">Kindle Amazon UK</a><a class="button light" href="https://www.amazon.com/dp/B0GXMH7TS5" rel="noopener">Kindle Amazon US</a></div></div></div></section>
 

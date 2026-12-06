@@ -4,11 +4,15 @@
   "time_uk": "19:30",
   "posts": [
     {
-      "image_url": "https://mattsellorsbooks.co.uk/weeks/week-2026-12-07/posts/1208-1930-postcards-from-everywhere-insta_post_2_inside.jpg",
-      "instagram_caption": "A peek inside Postcards from Everywhere 👀 Clear, boxed grids, a tidy word list and a little fact to start every puzzle.\nPerfect for a quiet evening, a long journey or a thoughtful gift.\nChristmas is coming 🎄 A lovely stocking filler for puzzle lovers.\n\n#wordsearch #puzzlebook #wordsearchpuzzles #puzzlesforadults #giftideas #AroundTheWorld #goldenhourpuzzles",
-      "facebook_caption": "A peek inside Postcards from Everywhere 👀 Clear, boxed grids, a tidy word list and a little fact to start every puzzle.\nPerfect for a quiet evening, a long journey or a thoughtful gift.\nChristmas is coming 🎄 A lovely stocking filler for puzzle lovers.\nFind it on Amazon: https://www.amazon.co.uk/dp/B0HSLHSV14",
-      "alt_text": "Inside pages of Postcards from Everywhere, a word search book: a puzzle page titled Italy with a short fact, a large boxed letter grid and a word list including Colosseum, Gondola, Pantheon and Sicily. It overlaps a solutions page where the found words for Italy and France are highlighted. Text reads \"Take a look inside\", \"A short fact on every puzzle\" and \"Full solutions at the back\".",
-      "book": "Postcards from Everywhere"
+      "page": "golden",
+      "page_name": "Golden Hour Puzzles",
+      "type": "image",
+      "image_url": "https://mattsellorsbooks.co.uk/weeks/week-2026-12-07/posts/1208-1800-the-moon-and-back-01-our-nearest-neighbour_post.jpg",
+      "video_url": "",
+      "instagram_caption": "Did you know? The Moon is Earth's only natural satellite. 🤔\nIt's the fact that opens the Our Nearest Neighbour puzzle in The Moon and Back. We've coloured in SATELLITE for you: can you find the other 19?\nFind the book on Amazon: link in bio.\nChristmas is coming 🎄 A lovely stocking filler for puzzle lovers.\n\n#TheMoon #wordsearch #puzzlebook #goldenhourpuzzles",
+      "facebook_caption": "Did you know? The Moon is Earth's only natural satellite. 🤔\nIt's the fact that opens the Our Nearest Neighbour puzzle in The Moon and Back. We've coloured in SATELLITE for you: can you find the other 19?\nFind the book on Amazon: https://www.amazon.co.uk/dp/B0HSLXTKXC\nChristmas is coming 🎄 A lovely stocking filler for puzzle lovers.",
+      "alt_text": "A word search grid from the Our Nearest Neighbour puzzle in The Moon and Back, with the word SATELLITE coloured in with a yellow highlighter pen. Text reads \"Did you know?\" and \"The Moon is Earth's only natural satellite.\".",
+      "book": "The Moon and Back"
     }
   ]
 }

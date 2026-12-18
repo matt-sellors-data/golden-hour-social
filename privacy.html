@@ -153,12 +153,36 @@ the details I hold about you at any time.</p>
 <h3>Emailing me</h3>
 <p>If you email hello@mattsellorsbooks.co.uk, I keep your message only for as long as I need to reply and follow up.</p>
 <h3>This website</h3>
-<p>The website itself doesn't use cookies or tracking. Buying links go to Amazon, Payhip or TES, which have their
-own privacy notices.</p>
+<p>The website itself doesn't use cookies. I count visits with GoatCounter, a small privacy-friendly
+service, so I can see which pages and buttons are useful. It records totals: the page visited, the button pressed,
+the site you came from, and your type of device and browser, screen size and country. Your IP address is
+used for a few hours at most, to avoid counting you twice, and isn't stored. It doesn't build a profile of you or
+follow you to other websites (see goatcounter.com/help/privacy).</p>
+<p>Buying links go to Amazon, Payhip or TES, which have their own privacy notices.</p>
 <h3>Questions</h3>
 <p>Email hello@mattsellorsbooks.co.uk. You also have the right to complain to the Information Commissioner's Office (ico.org.uk).</p>
 </div></div></section></main>
 <footer><div class="wrap">&copy; 2026 Matt Sellors. Books are sold on Amazon; prices and availability are set
 there. Free printables are for personal and classroom use. <a href="free-printables.html">All free printables</a> ·
 <a href="privacy.html">Privacy</a></div></footer>
+<!-- counter --><script data-goatcounter="https://mattsellorsbooks.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>(function(){
+function kind(a){var h=a.href||'';
+if(/^mailto:/i.test(h))return 'email';
+if(a.hasAttribute('download')||/\.pdf($|[?#])/i.test(h))return 'download';
+var m=/^https?:\/\/([^\/]+)/i.exec(h);if(!m||m[1]===location.host)return '';
+if(/(^|\.)amazon\./i.test(m[1]))return 'amazon';
+if(/(^|\.)payhip\.com$/i.test(m[1]))return 'payhip';
+if(/(^|\.)tes\.com$/i.test(m[1]))return 'tes';
+return 'link '+m[1].replace(/^www\./,'');}
+function words(e){return e?(e.textContent||'').replace(/\s+/g,' ').trim():'';}
+function press(ev){if(ev.type==='auxclick'&&ev.button!==1)return;
+var a=ev.target.closest&&ev.target.closest('a[href]');if(!a||!window.goatcounter||!window.goatcounter.count)return;
+var k=kind(a);if(!k)return;
+var card=a.closest('article,.feature'),about=words((card&&card.querySelector('h3'))||document.querySelector('h1'));
+var label=k==='email'?'Email link':(words(a)||(a.querySelector('img')?'Picture':'Link'));
+window.goatcounter.count({event:true,title:label,
+path:function(p){return [k,about,label,p].join(' | ').slice(0,250);}});}
+document.addEventListener('click',press);document.addEventListener('auxclick',press);
+})();</script><!-- /counter -->
 </body></html>

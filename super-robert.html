@@ -66,6 +66,7 @@ filter:drop-shadow(0 4px 6px rgba(0,0,0,.35));transform:rotate(-12deg);animation
 border:1px solid var(--sand)}
 .card img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:6px;box-shadow:0 6px 16px rgba(58,36,22,.18);
 margin-bottom:14px}
+.card.tall img{aspect-ratio:5/8}
 .card p{font-size:.95rem;margin:.2em 0 .8em}
 .card .links{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px}
 .card .links a{font-size:.8rem;padding:6px 10px;border-radius:999px;background:var(--sand);color:var(--brown);
@@ -82,6 +83,7 @@ border:1px solid var(--sand);transition:transform .15s}
 .inside figure{margin:0;background:var(--paper);border-radius:var(--radius);padding:12px;border:1px solid var(--sand)}
 .inside img{width:100%;border-radius:6px;display:block}
 .inside figcaption{font-style:italic;color:var(--grey);font-size:.95rem;padding:10px 4px 2px}
+.inside.comic{grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
 .faq{max-width:46em}.faq h3{font-size:1.15rem;margin:1.2em 0 .2em;color:var(--brown)}.faq p{margin:0}
 iframe.signup{width:100%;max-width:560px;height:1000px;border:0;display:block;margin:0 0 16px}
 .readers{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
@@ -110,8 +112,8 @@ section{padding:44px 0}header .wrap{padding-top:8px;padding-bottom:8px}nav{gap:2
 .wrap{padding:0 16px}}
 </style></head><body>
 <header><div class="wrap"><a class="brand" href="index.html">Matt <span>Sellors</span> Books</a>
-<nav><a href="index.html#picture-books">Picture books</a><a href="index.html#puzzle-books">Puzzle books</a>
-<a href="index.html#free">Free printables</a><a href="families.html">Families</a><a href="teachers.html">Teachers</a>
+<nav><a href="index.html#picture-books">Picture books</a><a href="comics.html">Comics</a>
+<a href="index.html#puzzle-books">Puzzle books</a><a href="index.html#free">Free printables</a><a href="families.html">Families</a><a href="teachers.html">Teachers</a>
 <a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav></div></header>
 <div class="banner" id="xmas-banner"><div class="wrap" id="xmas-text">🎄 Order by Friday 18 December for Christmas delivery · <a href="index.html#picture-books">Gift ideas</a></div></div>
 <script>(function () {
@@ -148,7 +150,9 @@ section{padding:44px 0}header .wrap{padding-top:8px;padding-bottom:8px}nav{gap:2
 <figcaption>Next Sunday was Street Party Day – hip hooray! – / With bunting and flags, and a band that would play.</figcaption></figure><figure><img src="assets/inside/super-robert-3.jpg" alt="A page from inside Super Robert: Now, down past the houses, where willows hang low, / There&#x27;s a crooked old bridge where the school children go." loading="lazy">
 <figcaption>Now, down past the houses, where willows hang low, / There&#x27;s a crooked old bridge where the school children go.</figcaption></figure><figure><img src="assets/inside/super-robert-4.jpg" alt="A page from inside Super Robert: Now the children cross over the bridge every day, / While Norman says &quot;Morning!&quot; and waves them away." loading="lazy">
 <figcaption>Now the children cross over the bridge every day, / While Norman says &quot;Morning!&quot; and waves them away.</figcaption></figure></div></div></section>
-<section class="alt"><div class="wrap"><h2>Free printables</h2>
+<section><div class="wrap"><h2>Read the comic too</h2><div class="feature"><img src="assets/covers/super-robert-comic.jpg" alt="Front cover of Super Robert: The Comic" loading="lazy">
+<div><p class="tagline">Kindle comic</p><h3>Super Robert: The Comic</h3><p>A lost little boy, a street party with no food and a roaring troll on the bridge are about to find out what Robert can do.</p>
+<a class="button" href="comics.html">See all the comics</a><a class="button light" href="https://www.amazon.co.uk/dp/B0HVMD49KQ" rel="noopener">Kindle Amazon UK</a><a class="button light" href="https://www.amazon.com/dp/B0HVMD49KQ" rel="noopener">Kindle Amazon US</a></div></div></div></section><section class="alt"><div class="wrap"><h2>Free printables</h2>
 <p class="intro">Colouring pages and activity sheets from the book, free to print at home or in the classroom.</p>
 <div class="printables"><a class="printable" href="printables/super-robert/spot-the-robin.html"><img src="printables/super-robert/spot-the-robin.jpg" alt="Preview of Can you spot the robin?" loading="lazy">
 <span>Can you spot the robin?</span><small>Free to print</small></a><a class="printable" href="printables/super-robert/colouring-robert.html"><img src="printables/super-robert/colouring-robert.jpg" alt="Preview of Colour Robert" loading="lazy">
